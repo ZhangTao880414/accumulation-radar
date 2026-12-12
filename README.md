@@ -62,7 +62,7 @@
 ## 安装 & 配置
 
 ```bash
-git clone https://github.com/connectfarm1/accumulation-radar.git
+git clone https://github.com/ZhangTao880414/accumulation-radar.git
 cd accumulation-radar
 
 # Python 3.8+ 即可，唯一依赖是 requests
